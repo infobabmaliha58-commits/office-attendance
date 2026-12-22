@@ -1,0 +1,2 @@
+{ "name": "office-attendance", "private": true, "type": "module",
+  "dependencies": { "@netlify/blobs": "^10.0.0", "qrcode": "^1.5.4" } }
